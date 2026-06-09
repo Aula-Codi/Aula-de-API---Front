@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <h1>Consumindo API - JSON Placeholder</h1>
+    <div id="top">
+      <input type="text" placeholder="Pesquisar título..." id="pesquisa" />
+    </div>
+
+    <div id="btn-container">
+      <button onclick="buscarPosts()">Buscar Posts</button>
+      <button onclick="filtrarPostUserUm()">Filtrar Posts User 1</button>
+      <button onclick="mapTitulo()">Mapear Títulos</button>
+      <button onclick="filtrarPost5()">Buscar Post 5</button>
+      <button onclick="ordenarPorId()">Ordenar por ID</button>
+    </div>
+
+    <div id="app"></div>
+  </body>
+</html>
